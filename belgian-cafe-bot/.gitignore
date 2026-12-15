@@ -1,0 +1,17 @@
+# Sirlər Git-ə düşməməlidir
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# C# admin paneli
+desktop-admin/**/bin/
+desktop-admin/**/obj/
+.vs/
+apikey.txt

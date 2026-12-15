@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    container_name: belgian-cafe-bot
+    # VM restart olanda və ya proqram çökəndə konteyner özü yenidən qalxır
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      # Default: yalnız VM daxilindən. Dəyişmək üçün .env-də API_BIND
+      - "${API_BIND:-127.0.0.1}:8000:8000"
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

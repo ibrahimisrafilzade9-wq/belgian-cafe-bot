@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RollForward>Major</RollForward>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>CafeAdmin.UI</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="apikey.txt" Condition="Exists('apikey.txt')" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CafeAdmin.Data\CafeAdmin.Data.csproj" />
+  </ItemGroup>
+</Project>
